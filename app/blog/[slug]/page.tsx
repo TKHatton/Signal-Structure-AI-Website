@@ -1,4 +1,6 @@
+import { Fragment } from 'react';
 import { notFound } from 'next/navigation';
+import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import SectionLabel from '@/components/SectionLabel';
@@ -143,7 +145,19 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 </h2>
                 <div className="font-body text-lg text-warmgray leading-relaxed space-y-4">
                   {section.paragraphs.map((p, i) => (
-                    <p key={i}>{p}</p>
+                    <Fragment key={i}>
+                      <p>{p}</p>
+                      {section.image?.afterParagraph === i + 1 && (
+                        <Image
+                          src={section.image.src}
+                          alt={section.image.alt}
+                          width={section.image.width}
+                          height={section.image.height}
+                          sizes="(max-width: 768px) 100vw, 768px"
+                          className="w-full h-auto rounded-card"
+                        />
+                      )}
+                    </Fragment>
                   ))}
                 </div>
               </div>

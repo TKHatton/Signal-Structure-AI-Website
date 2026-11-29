@@ -1,3 +1,12 @@
+// An optional picture inside a section, shown after that many paragraphs.
+export interface BlogImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  afterParagraph: number;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -7,12 +16,113 @@ export interface BlogPost {
   description: string;
   readTime: string;
   content: string[];
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: { heading: string; paragraphs: string[]; image?: BlogImage }[];
   cta: { text: string; href: string; buttonLabel?: string };
   schema: object;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "how-to-write-an-answer-ai-can-quote",
+    title: "How Do You Write an Answer AI Can Quote? Simplified",
+    date: '2026-11-30',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "AI can repeat one line from your website without the rest of the page around it. How to write an answer that still makes sense by itself, why you don't have to write like a robot, and a quick test for your own website.",
+    readTime: '4 min read',
+    content: [
+      "In September, I decided people were waiting too long for their Signal Score report. My website promised it in two business days, and I wanted to get that down to 30 minutes if I could.",
+      "Then I fixed a setting on my end and placed a test order. The report showed up that same day. I'd automated it in August, but seven pages of my website still gave the old wait. Six said two business days and one said 48 hours. One line even said the report was \"done by hand.\"",
+      "Those sentences were short, clear and easy to repeat. They were also wrong. If an AI tool had passed one along to a customer, it would have been quoting me correctly.",
+      "AI can repeat a line from your website without the rest of the page around it. That line has to make sense by itself, and it has to be true today.",
+    ],
+    sections: [
+      {
+        heading: "The signal: write one answer that still makes sense when it's lifted off the page",
+        paragraphs: [
+          "Think of one text message, screenshotted from a long conversation: \"Yes, but only on Thursdays.\" You know what it means because you know the question. Nobody else does.",
+          "Answers on a website can have the same problem. Microsoft says AI assistants \"don't read a page top to bottom like a person would.\" They break it into smaller pieces and build answers from those. One of Microsoft's tips is to write sentences that \"make sense even when pulled out of context.\"",
+          "Here's an example business, made up for this issue. A customer asks Blue Door Piano Tuning, \"Do you work on old pianos?\" The website says, \"Yes, but we have to see it first.\" Lifted off the page, that could be about a piano, a couch or a used car.",
+          "A stronger answer is \"Blue Door Piano Tuning in Asheboro tunes pianos more than 50 years old, after a 30-minute inspection.\" It names the business, the service, the place and the catch.",
+          "Put your answer near the top of the page, right under the question. Growth advisor Kevin Indig studied 18,012 ChatGPT citations, and 44.2% pointed to the first 30% of the page's text. That's a pattern, and it doesn't guarantee anything. Microsoft says there's \"no secret sauce\" for getting picked, either.",
+        ],
+        image: {
+          src: '/blog/how-to-write-an-answer-ai-can-quote/answer-lifted-off-the-page.png',
+          alt: "Two answers lifted off a page. \"Yes, but we have to see it first\" could be about a piano, a couch or a used car. \"Blue Door Piano Tuning in Asheboro tunes pianos more than 50 years old, after a 30-minute inspection\" names the business, the service, the place and the catch. Blue Door Piano Tuning is a made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 4,
+        },
+      },
+      {
+        heading: "The static: \"I have to write like a robot so AI can read it\"",
+        paragraphs: [
+          "Google's guide to its AI search features says, \"You don't need to write in a specific way just for generative AI search.\" It also says you don't have to break your pages into tiny pieces. That guide only covers Google, but the advice is good for your human readers too.",
+          "Robot writing often repeats one phrase until it stops meaning anything: \"Our Asheboro piano tuning team handles Asheboro piano tuning for all your Asheboro piano tuning needs.\" By the third Asheboro, the piano wants to move.",
+          "That's keyword stuffing. I wrote about it in The New Word of Mouth as one of the ways people gamed Google's rankings. Google's spam policies still ban it.",
+          "A study published in 2024 tested it on AI answers. The team included researchers from Princeton University and the Indian Institute of Technology Delhi. Keyword stuffing didn't help a page take up more of the AI's answer. On average, adding statistics or quotes from credible sources did. The main tests used an older AI model, so I trust the direction more than the exact percentages.",
+        ],
+        image: {
+          src: '/blog/how-to-write-an-answer-ai-can-quote/asheboro-piano-wants-to-move.png',
+          alt: "A made-up sentence that says Asheboro three times, with each Asheboro shown as static. Beside it, a piano on wheels rolls away. The headline says, \"By the third Asheboro, the piano wants to move.\"",
+          width: 1600,
+          height: 900,
+          afterParagraph: 2,
+        },
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "Microsoft's own example is a dishwasher. Its guide says a product page should say \"42 dB dishwasher designed for open-concept kitchens\" instead of \"quiet dishwasher.\" Every dishwasher ad says quiet. The number gives a shopper something to compare.",
+          "My fix was even plainer. By the next day, I'd updated the old wait on all seven pages. One old line left behind could still be the one AI repeats.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Pick the question customers ask you most. Find your answer on your website.",
+          "2. Paste only the answer into a blank note. Could a stranger tell which business it's about, what you're offering and any limits?",
+          "3. Check that it's still true. Fix what's missing or old, then put the new answer near the top of the page, under the question.",
+          "If you change a price, a wait time or a policy, search your website for the old one.",
+          "My old answer was easy to quote. Now I check that it's true first. Next week is about proof AI can repeat.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+        image: {
+          src: '/blog/how-to-write-an-answer-ai-can-quote/blank-note-test.png',
+          alt: "The blank-note test. A blank note says, \"Paste only your answer here.\" Beside it are four questions to check: Which business is it? What are you offering? Are there any limits? Is it still true?",
+          width: 1600,
+          height: 900,
+          afterParagraph: 3,
+        },
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/how-to-write-an-answer-ai-can-quote#article",
+      headline: "How Do You Write an Answer AI Can Quote? Simplified",
+      description: "AI can repeat one line from your website without the rest of the page around it. How to write an answer that still makes sense by itself, why you don't have to write like a robot, and a quick test for your own website.",
+      datePublished: '2026-11-30',
+      dateModified: '2026-11-30',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/how-to-write-an-answer-ai-can-quote",
+      },
+      keywords: ['how to write an answer AI can quote', 'get quoted by AI', 'how to show up in ChatGPT', 'keyword stuffing', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 760,
+      inLanguage: 'en-US',
+    },
+  },
   {
     slug: "describe-your-business-in-one-sentence",
     title: "How Do You Describe Your Business in One Sentence? Simplified",
