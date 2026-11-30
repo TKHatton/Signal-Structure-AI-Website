@@ -12,6 +12,7 @@ const mainLinks = [
   { href: '/signal-score-report', label: 'Signal Score' },
   { href: '/signal-services', label: 'Services' },
   { href: '/resources', label: 'Resources' },
+  { href: '/blog', label: 'Blog' },
 ];
 
 const aboutLinks = [
@@ -22,11 +23,12 @@ const aboutLinks = [
   { href: '/contact', label: 'Contact' },
 ];
 
-const allLinks = [
+export const allLinks = [
   { href: '/signal-score-report', label: 'Signal Score' },
   { href: '/signal-services', label: 'Services' },
   { href: '/signal-watch', label: 'Signal Watch' },
   { href: '/resources', label: 'Resources' },
+  { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About Lenise' },
   { href: '/book', label: 'The Book' },
   { href: '/why-this-matters', label: 'Why This Matters' },
@@ -226,7 +228,7 @@ export default function Nav() {
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'tween', duration: 0.3 }}
-            className="fixed top-0 right-0 bottom-0 w-full sm:w-80 bg-white shadow-2xl z-50 lg:hidden"
+            className="fixed top-0 right-0 bottom-0 w-full sm:w-80 bg-white shadow-2xl z-50 overflow-y-auto lg:hidden"
           >
             <div className="p-6">
               <div className="flex justify-between items-center mb-8">
