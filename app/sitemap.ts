@@ -1,12 +1,13 @@
 import type { MetadataRoute } from 'next'
+import { getAllPosts, isListedInSearch } from '@/lib/blog-posts'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://signalstructure.ai'
 
   // Only list pages that are publicly indexable. Retired/paused pages
-  // (/services, /client-knowledge, /how-it-works, /our-approach) and the
-  // noindexed blog are intentionally excluded so we never tell crawlers to
-  // index a page we've hidden.
+  // (/services, /client-knowledge, /how-it-works, /our-approach) and blog
+  // posts hidden from search are intentionally excluded so we never tell
+  // crawlers to index a page we've hidden.
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
@@ -141,5 +142,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  return staticPages
+  // getAllPosts() leaves out posts with a future date and puts the newest first.
+  const listedPosts = getAllPosts().filter(isListedInSearch)
+  const blogPages: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/blog`,
+      lastModified: listedPosts[0] ? new Date(listedPosts[0].date) : undefined,
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    },
+    ...listedPosts.map((post) => ({
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: new Date(post.date),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+  ]
+
+  return [...staticPages, ...blogPages]
 }

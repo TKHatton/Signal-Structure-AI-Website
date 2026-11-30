@@ -8,7 +8,7 @@ import FadeIn from '@/components/FadeIn';
 import GridTexture from '@/components/GridTexture';
 import Button from '@/components/Button';
 import SignalDot from '@/components/SignalDot';
-import { getPostBySlug, getAllPosts } from '@/lib/blog-posts';
+import { getPostBySlug, getAllPosts, isListedInSearch } from '@/lib/blog-posts';
 
 interface BlogPostPageProps {
   params: { slug: string };
@@ -27,6 +27,7 @@ export async function generateMetadata({
 }: BlogPostPageProps): Promise<Metadata> {
   const post = getPostBySlug(params.slug);
   if (!post) return {};
+  const listed = isListedInSearch(post);
 
   return {
     title: `${post.title} | The Signal Report`,
@@ -35,8 +36,8 @@ export async function generateMetadata({
       canonical: `/blog/${params.slug}`,
     },
     robots: {
-      index: false,
-      follow: false,
+      index: listed,
+      follow: listed,
     },
     openGraph: {
       title: post.title,
@@ -83,15 +84,19 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
   return (
     <main>
-      {/* JSON-LD Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(post.schema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      {/* JSON-LD Schema. Posts hidden from search don't describe themselves to it. */}
+      {isListedInSearch(post) && (
+        <>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(post.schema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+          />
+        </>
+      )}
 
       {/* Section 1: Post Header */}
       <section className="relative bg-navy text-white">

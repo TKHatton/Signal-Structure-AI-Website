@@ -3,7 +3,7 @@ import SectionLabel from '@/components/SectionLabel';
 import FadeIn from '@/components/FadeIn';
 import GridTexture from '@/components/GridTexture';
 import SignalDot from '@/components/SignalDot';
-import { getAllPosts } from '@/lib/blog-posts';
+import { getAllPosts, isListedInSearch } from '@/lib/blog-posts';
 
 export const metadata = {
   title: 'The Signal Report | Signal & Structure AI Blog',
@@ -13,8 +13,8 @@ export const metadata = {
     canonical: '/blog',
   },
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 
@@ -108,7 +108,11 @@ export default function BlogPage() {
             <div className="space-y-8">
               {posts.map((post, index) => (
                 <FadeIn key={post.slug} delay={index * 0.1}>
-                  <Link href={`/blog/${post.slug}`} className="block group">
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    rel={isListedInSearch(post) ? undefined : 'nofollow'}
+                    className="block group"
+                  >
                     <article className="bg-white rounded-card shadow-card p-6 md:p-8 transition-shadow duration-300 hover:shadow-card-hover">
                       <div className="flex items-center gap-3 mb-4">
                         <span className="font-body text-xs font-semibold text-copper uppercase tracking-wider">

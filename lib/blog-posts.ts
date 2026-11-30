@@ -769,6 +769,13 @@ export function isPublished(post: Pick<BlogPost, 'date'>, now: Date = new Date()
   return post.date <= todayInEastern(now);
 }
 
+// Search engines may list Signal & Static posts. Every other post stays hidden
+// from search but still opens (LT's choice, 2026-11-29). The page settings, the
+// blog list links and the sitemap all use this rule, so they can't disagree.
+export function isListedInSearch(post: Pick<BlogPost, 'pillar'>): boolean {
+  return post.pillar === 'Signal & Static';
+}
+
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug && isPublished(post));
 }
