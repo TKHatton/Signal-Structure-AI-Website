@@ -17,7 +17,7 @@ export interface BlogPost {
   readTime: string;
   content: string[];
   sections: { heading: string; paragraphs: string[]; image?: BlogImage }[];
-  cta: { text: string; href: string; buttonLabel?: string };
+  cta: { text: string; href: string; buttonLabel: string };
   schema: object;
 }
 
@@ -580,7 +580,8 @@ export const blogPosts: BlogPost[] = [
     ],
     cta: {
       text: 'Get your Signal Score and see what AI platforms are actually saying about your business.',
-      href: '/signal-score',
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
     },
     schema: {
       '@context': 'https://schema.org',
@@ -652,7 +653,8 @@ export const blogPosts: BlogPost[] = [
     ],
     cta: {
       text: 'Get your Signal Score and find out what AI actually says about your business.',
-      href: '/signal-score',
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
     },
     schema: {
       '@context': 'https://schema.org',
@@ -725,7 +727,8 @@ export const blogPosts: BlogPost[] = [
     ],
     cta: {
       text: 'Get your Signal Score and find out where you stand.',
-      href: '/signal-score',
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
     },
     schema: {
       '@context': 'https://schema.org',

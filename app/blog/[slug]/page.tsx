@@ -8,7 +8,6 @@ import FadeIn from '@/components/FadeIn';
 import GridTexture from '@/components/GridTexture';
 import Button from '@/components/Button';
 import SignalDot from '@/components/SignalDot';
-import { SKOOL_URL } from '@/lib/constants';
 import { getPostBySlug, getAllPosts } from '@/lib/blog-posts';
 
 interface BlogPostPageProps {
@@ -174,7 +173,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 {post.cta.text}
               </p>
               <Button href={post.cta.href} variant="primary">
-                {post.cta.buttonLabel || 'Join the Community'}
+                {post.cta.buttonLabel}
               </Button>
             </div>
           </FadeIn>
@@ -196,22 +195,6 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 </Link>
               </div>
             </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Section 3: Bottom CTA */}
-      <section className="relative bg-navy text-white section-padding">
-        <GridTexture />
-        <div className="relative z-10 max-w-3xl mx-auto text-center">
-          <FadeIn>
-            <h2 className="font-display text-section-heading mb-8 text-white">
-              AI is already talking about businesses in your industry. Make sure
-              it knows yours.
-            </h2>
-            <Button href={SKOOL_URL} variant="primary">
-              Join the Community
-            </Button>
           </FadeIn>
         </div>
       </section>

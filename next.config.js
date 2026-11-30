@@ -52,11 +52,18 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        // The standalone Signal Score session is retired; send it to the program.
+        // Old link for the retired Signal Score session.
         source: '/signal-score',
-        destination: '/services',
+        destination: '/signal-services',
         permanent: true,
       },
+      // There is no community (2026-11-29). These old pages stay in app/ but
+      // can't be opened. Temporary redirects, so this can be undone.
+      ...['/services', '/client-knowledge', '/how-it-works', '/our-approach'].map((source) => ({
+        source,
+        destination: '/signal-services',
+        permanent: false,
+      })),
     ]
   },
 }

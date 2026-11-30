@@ -28,7 +28,7 @@ The WebMCP tools let an AI agent working inside the visitor's browser ask the si
 
 ## 3. Architecture
 
-- **Pages:** `app/` (App Router). Retired pages stay in the repo with `robots: noindex` and out of the sitemap: `/services`, `/client-knowledge`, `/how-it-works`, `/our-approach`, the blog, and `/signal-report`.
+- **Pages:** `app/` (App Router). Retired pages stay in the repo with `robots: noindex` and out of the sitemap: `/services`, `/client-knowledge`, `/how-it-works`, `/our-approach`, the blog, and `/signal-report`. Since 2026-11-29 the first four also redirect to `/signal-services` (temporary redirects in `next.config.js`), because there is no community to join. `tests/community.removed.test.ts` keeps Skool links and join buttons off every other page.
 - **Single source for prices and links:** `lib/constants.ts`. Every page, `llms.txt`, and every WebMCP tool reads from it. Never hardcode a price anywhere else.
 - **Services and the recommendation logic:** `lib/services.ts`, shared by `components/ServiceFinder.tsx` and the `recommend_service` tool so they cannot disagree.
 - **Crawler files:** `app/robots.ts`, `app/sitemap.ts`, `app/llms.txt/route.ts`.
@@ -171,3 +171,4 @@ Every WebMCP result goes straight into the visitor's AI assistant, and every too
 - 2026-09-21: `llms.txt`, sitemap and robots fixes, per-page social cards, contact and quiz schema
 - 2026-09-21: WebMCP tools on the `webmcp` branch, vitest added
 - 2026-09-21: security headers, report-only CSP, `security.txt`, WebMCP security rules and tests
+- 2026-11-29: community content removed from the blog and Resources; the four old community pages redirect to `/signal-services`

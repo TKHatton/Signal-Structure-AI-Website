@@ -2,9 +2,7 @@ import Link from 'next/link';
 import SectionLabel from '@/components/SectionLabel';
 import FadeIn from '@/components/FadeIn';
 import GridTexture from '@/components/GridTexture';
-import Button from '@/components/Button';
 import SignalDot from '@/components/SignalDot';
-import { SKOOL_URL } from '@/lib/constants';
 import { getAllPosts } from '@/lib/blog-posts';
 
 export const metadata = {
@@ -152,21 +150,6 @@ export default function BlogPage() {
               ))}
             </div>
           )}
-        </div>
-      </section>
-
-      {/* Section 3: Bottom CTA */}
-      <section className="relative bg-navy text-white section-padding">
-        <GridTexture />
-        <div className="relative z-10 max-w-3xl mx-auto text-center">
-          <FadeIn>
-            <h2 className="font-display text-section-heading mb-8 text-white">
-              Want to know what AI is saying about your business right now?
-            </h2>
-            <Button href={SKOOL_URL} variant="primary">
-              Join the Community
-            </Button>
-          </FadeIn>
         </div>
       </section>
     </main>

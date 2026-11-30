@@ -1,6 +1,5 @@
-// Skool community: yearly $497 or monthly $49 with a 12-month commitment.
-// Primary CTA across the site. Members get the community, weekly working
-// sessions, and the shared work of becoming visible to AI together.
+// Retired: there is no community, and this Skool page is gone (2026-11-29).
+// Only the old redirected pages still use these. Don't use them on new pages.
 export const SKOOL_URL = "https://www.skool.com/signal-structure-ai-2338/about";
 export const COMMUNITY_YEARLY = "$497";
 export const COMMUNITY_MONTHLY = "$49";

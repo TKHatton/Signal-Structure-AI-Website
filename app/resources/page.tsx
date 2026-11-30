@@ -739,8 +739,7 @@ export default function ResourcesPage() {
             </p>
             <p className="font-body text-warmgray mb-8 max-w-2xl mx-auto">
               We spotlight businesses that are working to become more
-              discoverable. If you are on that journey too, this is your
-              community.
+              discoverable.
             </p>
             <NewsletterForm source="resources-page" />
           </FadeIn>
