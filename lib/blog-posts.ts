@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-proof-does-ai-repeat",
     title: "What Proof Does AI Repeat? Simplified",
-    date: '2026-12-07',
+    date: '2026-12-03',
     author: 'Lenise Kenney',
     pillar: 'Signal & Static',
     description:
@@ -103,8 +103,8 @@ export const blogPosts: BlogPost[] = [
       '@id': "https://signalstructure.ai/blog/what-proof-does-ai-repeat#article",
       headline: "What Proof Does AI Repeat? Simplified",
       description: "AI tools can only pass along what they find about your business. Why a claim with a name, a number and a date carries further than \"award-winning,\" why proof on other people's websites counts, and a quick test for your own pages.",
-      datePublished: '2026-12-07',
-      dateModified: '2026-12-07',
+      datePublished: '2026-12-03',
+      dateModified: '2026-12-03',
       author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
       publisher: { '@id': 'https://signalstructure.ai/#organization' },
       isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
