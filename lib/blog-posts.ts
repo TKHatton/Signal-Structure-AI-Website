@@ -23,6 +23,102 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "what-proof-does-ai-repeat",
+    title: "What Proof Does AI Repeat? Simplified",
+    date: '2026-12-07',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "AI tools can only pass along what they find about your business. Why a claim with a name, a number and a date carries further than \"award-winning,\" why proof on other people's websites counts, and a quick test for your own pages.",
+    readTime: '4 min read',
+    content: [
+      "\"Award-winning\" shows up on a lot of small business websites. So do \"trusted by thousands\" and \"the best in town.\" They sound like proof, but none of them says which award, which thousands or which town voted.",
+      "Microsoft's guide to getting into AI search answers puts it plainly: \"Avoid vague language.\" It says words like innovative \"mean little without specifics.\"",
+      "When an AI tool describes your business, it can only pass along what it finds. A claim with a name, a number and a date attached gives it something to repeat. A claim with nothing attached gives it an adjective.",
+    ],
+    sections: [
+      {
+        heading: "The signal: attach the receipt to every claim you want repeated",
+        paragraphs: [
+          "A receipt doesn't say \"I paid, trust me.\" It says what, how much, where and when. Anyone can check it.",
+          "Your proof can work the same way. Microsoft's guide says to \"anchor claims in measurable facts.\" In practice, that means a claim answers who said so, what exactly and since when.",
+          "Here's an example business, made up for this issue. Tanager Plumbing in Siler City writes \"experienced, licensed and trusted\" on its homepage. A stronger version is \"Tanager Plumbing has held a North Carolina plumbing contractor license since 2011.\" Its license number is on the page, so anyone can check it with the state board.",
+          "The best receipts don't live only on your own site. In 2025, University of Toronto researchers tested which sources AI search tools cite when people ask what product or brand to choose. The tools leaned hard toward what the researchers called earned media: third-party sources, such as reviews and press, over a brand's own pages. In one test, 81.9% of the sources AI cited for car questions in the US were earned.",
+          "The study covered products and brands, not local shops, and its numbers show trends, not rules. Still, proof that shows up somewhere you don't control is harder to wave away.",
+        ],
+        image: {
+          src: '/blog/what-proof-does-ai-repeat/attach-the-receipt.png',
+          alt: "Attach the receipt to the claim. On the left, a vague line: \"Experienced, licensed and trusted.\" Says who? Since when? On the right, a receipt for Tanager Plumbing in Siler City: an NC plumbing contractor license, issued by the state licensing board, since 2011, with the license number on the page. Tanager Plumbing is a made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 3,
+        },
+      },
+      {
+        heading: "The static: adjectives dressed up as proof",
+        paragraphs: [
+          "\"Trusted by thousands\" is a lot of people to never name one of. \"Award-winning\" with no award is a trophy case with the lights off.",
+          "Microsoft calls these \"unanchored claims\" and says they leave AI \"unsure how to classify\" what you're describing.",
+          "Made-up proof is worse than none. Since October 2024, the US Federal Trade Commission has banned fake reviews and testimonials, including ones written by AI. If an AI tool repeats a fake, you've spread it twice.",
+        ],
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "This fall I ran a Signal Score for a coach. When the AI tools answered from memory, one of them invented two founders for her business. When they could search the web, all four described her correctly, and two recommended her by name. The difference was what they could find.",
+          "That made me curious about my own receipts, so I searched for my name on websites I don't own.",
+          "In November, I spoke at Advance HE's Artificial Intelligence Symposium. Their programme lists my name and my talk, about a training I led where one woman used what she learned to get a new job two days later.",
+          "She Is AI's team page lists my title, and the 2025 Open Source Accessibility Summit in Raleigh names me as a speaker. Those are some of the places I'm found, and there are others.",
+          "I didn't write any of those pages, and I can't change them. That's why they count. When someone asks an AI tool who teaches this, it isn't stuck with what I say about myself. It can find other people saying it.",
+          "One of them shows how thin a receipt can be. When I spoke at that summit, I didn't have a company to list yet, so the page shows my name and nothing else. The other speakers have a title and an organization next to theirs. A name by itself is hard for a person, or an AI tool, to connect to anything.",
+          "Now I know where some of my receipts live. Here's how to find yours.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Open your homepage and your About page. Highlight every word that sounds like proof but names nothing: best, trusted, award-winning, experienced, top-rated.",
+          "2. For each one, write the receipt next to it: who said so, what exactly and since when. If you can't find a receipt, cut the word.",
+          "3. Search your business name and look for pages you didn't write: a license lookup, a chamber directory, an event page, a local news story. Those are receipts too. If one has old or missing details, ask whoever runs it to update it.",
+          "I'd rather give AI one fact it can check than ten words it has to take on faith. Next week is about using the same name everywhere.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+        image: {
+          src: '/blog/what-proof-does-ai-repeat/says-who-test.png',
+          alt: "The \"Says who?\" test. Six words that sound like proof but name nothing: best, trusted, top-rated, award-winning, experienced, the leading. Have a receipt? Write who said so, what and since when. Found on another site? That counts too. No receipt? Cut the word.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 3,
+        },
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/what-proof-does-ai-repeat#article",
+      headline: "What Proof Does AI Repeat? Simplified",
+      description: "AI tools can only pass along what they find about your business. Why a claim with a name, a number and a date carries further than \"award-winning,\" why proof on other people's websites counts, and a quick test for your own pages.",
+      datePublished: '2026-12-07',
+      dateModified: '2026-12-07',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/what-proof-does-ai-repeat",
+      },
+      keywords: ['proof AI can repeat', 'how to get recommended by AI', 'vague marketing claims', 'earned media', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 776,
+      inLanguage: 'en-US',
+    },
+  },
+  {
     slug: "how-to-write-an-answer-ai-can-quote",
     title: "How Do You Write an Answer AI Can Quote? Simplified",
     date: '2026-11-30',

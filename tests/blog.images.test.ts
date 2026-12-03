@@ -17,6 +17,12 @@ describe('blog post pictures', () => {
     ).toHaveLength(3);
   });
 
+  it('issue 5 has two pictures', () => {
+    expect(
+      pictures.filter((p) => p.slug === 'what-proof-does-ai-repeat')
+    ).toHaveLength(2);
+  });
+
   it('every picture file exists in the public folder', () => {
     for (const { image } of pictures) {
       expect(existsSync(join(process.cwd(), 'public', image.src)), image.src).toBe(true);
