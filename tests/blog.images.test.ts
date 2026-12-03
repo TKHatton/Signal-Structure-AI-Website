@@ -23,6 +23,12 @@ describe('blog post pictures', () => {
     ).toHaveLength(2);
   });
 
+  it('issue 6 has two pictures', () => {
+    expect(
+      pictures.filter((p) => p.slug === 'does-your-business-name-match-everywhere')
+    ).toHaveLength(2);
+  });
+
   it('every picture file exists in the public folder', () => {
     for (const { image } of pictures) {
       expect(existsSync(join(process.cwd(), 'public', image.src)), image.src).toBe(true);

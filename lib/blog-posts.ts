@@ -23,6 +23,97 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "does-your-business-name-match-everywhere",
+    title: "Does Your Business Name Match Everywhere? Simplified",
+    date: '2026-12-07',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "AI tools connect everything they find about your business by its name. Why one version of your name, used word for word everywhere, helps them recognize you, why extra words in your Google name backfire, and a quick check for your own listings.",
+    readTime: '4 min read',
+    content: [
+      "Google keeps a list of business names it won't accept on a Business Profile. \"TD Bank, America's Most Convenient Bank\" is on it. So is \"Midas Auto Service Experts.\" The bank and the auto shop are fine. The extra words are the problem.",
+      "Google's rule is that your name should match the one on your storefront, your website and your stationery, the one your customers know. That rule is about one listing. It also explains how AI tools work out who you are.",
+      "When a customer asks an AI tool about your business, the tool pulls from your website, your Google listing, your LinkedIn, your Facebook page and directories you may have forgotten. If your name looks the same in all of those places, they read as one business. If it shows up four different ways, the tool has to guess whether that's one business or four.",
+    ],
+    sections: [
+      {
+        heading: "The signal: pick one version of your business name and use it everywhere, word for word",
+        paragraphs: [
+          "Think about the contacts in your phone. Save the same person as \"Dana,\" \"Dana Smith\" and \"Dana (plumber),\" and you end up with three contacts and a text that goes to the wrong one. Most phones have a button that merges duplicates for that reason.",
+          "AI tools try to do the same merging, and they need matching names to do it well. Microsoft's guidelines for Bing and Copilot say to \"use clear and consistent naming for people, organizations, products, and locations.\" They add that clear naming \"improves grounding visibility and citation accuracy,\" which means AI answers can find you and credit you correctly.",
+          "Here's an example business, made up for this issue. Its sign says Juniper Lane Bakery. Its website says Juniper Lane Bakery & Cafe. Its Google listing says Juniper Lane Bakery Mebane Best Cakes. Its Facebook page says JLB Sweets. That's four names for one bakery, and only the first one is on the sign.",
+          "If people also know you by a short name, you don't have to hide it. Google's guide for the code behind your website has a spot for one main name and one alternate name. Write both down once, and use the main one everywhere else.",
+        ],
+        image: {
+          src: '/blog/does-your-business-name-match-everywhere/four-names-one-bakery.png',
+          alt: "Four names, one bakery. The sign says Juniper Lane Bakery, the one customers know. The website says Juniper Lane Bakery & Cafe, the Google listing says Juniper Lane Bakery Mebane Best Cakes, and the Facebook page says JLB Sweets. Juniper Lane Bakery is a made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 3,
+        },
+      },
+      {
+        heading: "The static: dressing up your name",
+        paragraphs: [
+          "A city, a service or a slogan added to your name can look like free advertising. Google calls it \"unnecessary information\" and says it \"could result in the suspension of your Business Profile.\" Losing the listing is a steep price for three extra words.",
+          "It also splits your name into versions. Juniper Lane Bakery Mebane Best Cakes doesn't match the sign, the website or anything a customer would type. Put the city and the cakes in your description and your first sentence, where they help, and leave the name alone.",
+        ],
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "In October, I ran a Signal Score for a consultant whose business name was one word away from a charity in London. Four of the five AI tools I checked described the charity instead of her. She had no Google listing to anchor her name, and the closest match won.",
+          "A shared name isn't something you can always fix. What you can control is giving AI one version of yours, used the same way in every place you show up, with your town and your work in the first sentence beside it.",
+          "My own notes have a rule about this. My company is Signal & Structure AI, written that way every time. If the name ever changes, it changes everywhere at once, not one page at a time.",
+          "That's how I keep mine straight. Here's how to check yours.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Write down the name on your sign, your business cards or your invoices. That's your name.",
+          "2. Search for it, then open your website, Google Business Profile, LinkedIn, Facebook and two directories you're listed in. Write down every version you find.",
+          "3. Change the ones you control to match, word for word. Move any city, service or slogan out of the name and into your description.",
+          "A name is the first thing a customer types. I'd like it to lead to one business. Next week is about reviews that say what you did.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+        image: {
+          src: '/blog/does-your-business-name-match-everywhere/one-name-every-place.png',
+          alt: "One name, every place. A checklist with Juniper Lane Bakery written the same way on the sign and cards, website, Google Business Profile, LinkedIn, Facebook and directories. Made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 3,
+        },
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/does-your-business-name-match-everywhere#article",
+      headline: "Does Your Business Name Match Everywhere? Simplified",
+      description: "AI tools connect everything they find about your business by its name. Why one version of your name, used word for word everywhere, helps them recognize you, why extra words in your Google name backfire, and a quick check for your own listings.",
+      datePublished: '2026-12-07',
+      dateModified: '2026-12-07',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/does-your-business-name-match-everywhere",
+      },
+      keywords: ['consistent business name', 'same business name everywhere', 'Google Business Profile name', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 685,
+      inLanguage: 'en-US',
+    },
+  },
+  {
     slug: "what-proof-does-ai-repeat",
     title: "What Proof Does AI Repeat? Simplified",
     date: '2026-12-03',
