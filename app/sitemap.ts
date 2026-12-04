@@ -101,8 +101,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/terms-of-visibility`,
-      lastModified: new Date('2026-11-24'),
+      lastModified: new Date('2026-12-04'),
       changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/terms-of-visibility/who-benefits-when-you-click-accept`,
+      lastModified: new Date('2026-12-04'),
+      changeFrequency: 'monthly',
       priority: 0.8,
     },
     {

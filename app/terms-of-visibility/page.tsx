@@ -70,6 +70,15 @@ const PLATFORMS = [
   { name: 'Google Cloud', group: 'The engines', checked: 'Nov 24, 2026' },
 ];
 
+const ARTICLES = [
+  {
+    href: '/terms-of-visibility/who-benefits-when-you-click-accept',
+    label: 'Article · December 4, 2026',
+    title: 'Who Benefits When You Click Accept?',
+    blurb: 'What I found when I finally looked up what cookie banners are asking.',
+  },
+];
+
 const PAPERS = [
   {
     href: '/resources/chatgpt-business-hub-fine-print',
@@ -197,6 +206,30 @@ export default function TermsOfVisibilityPage() {
               Google Business Profile, Apple Business Connect, Yelp, LinkedIn, YouTube
             </span>
           </div>
+        </div>
+      </section>
+
+      {/* Articles */}
+      <section id="articles" className="max-w-6xl mx-auto px-6 pt-16 pb-2 scroll-mt-24">
+        <h2 className={`${heading} m-0 mb-6 text-[32px]`}>Articles</h2>
+        <div className="flex flex-col gap-4">
+          {ARTICLES.map((a) => (
+            <Link
+              key={a.href}
+              href={a.href}
+              className="bg-[#161A3F] border border-[#262C66] rounded-xl p-8 flex flex-wrap gap-x-8 gap-y-4 items-center hover:border-[#FFC61A] transition-colors"
+            >
+              <span className="flex-[999_1_420px] min-w-0 flex flex-col gap-2">
+                <span className="text-xs font-bold tracking-[0.12em] uppercase text-[#9BA2D6]">{a.label}</span>
+                <span className="text-[26px] leading-snug font-extrabold text-[#EEF0FA]">{a.title}</span>
+                <span className="text-[16px] text-[#C5CAEC]">{a.blurb}</span>
+                <span className="text-[15px] text-[#9BA2D6]">By Lenise Kenney</span>
+              </span>
+              <span className="bg-[#FFC61A] text-[#0B0E26] font-bold text-[15px] px-5 py-3.5 rounded-lg">
+                Read the article
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 
