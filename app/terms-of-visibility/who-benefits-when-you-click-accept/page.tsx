@@ -131,7 +131,7 @@ export default function CookiesArticlePage() {
             Who benefits when you <span className="text-[#FFC61A]">click accept?</span>
           </h1>
           <p className="m-0 text-[21px] leading-relaxed text-[#C5CAEC] max-w-2xl">{ARTICLE.subtitle}</p>
-          <p className="m-0 text-[15px] text-[#9BA2D6]">By Lenise Kenney · Signal &amp; Structure AI</p>
+          <p className="m-0 text-[15px] text-[#9BA2D6]">By Lenise Kenney</p>
         </div>
       </section>
 

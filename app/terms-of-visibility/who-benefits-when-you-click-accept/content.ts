@@ -103,7 +103,7 @@ export const ARTICLE: {
             },
             {
               "place": "Most of the US",
-              "text": "No general rule."
+              "text": "Tracking starts on. There’s no general cookie rule, though about a dozen states let residents opt out."
             }
           ]
         },
