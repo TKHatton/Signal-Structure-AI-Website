@@ -23,6 +23,87 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-do-you-get-ai-to-mention-your-business",
+    title: "How Do You Get AI to Mention Your Business? Simplified",
+    date: '2026-12-21',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "AI tools often use or link a business's work without saying its name. What the research says gets your name into the answer, why the llms.txt file won't do it, and a ten-minute check of your own.",
+    readTime: '4 min read',
+    content: [
+      "Earlier this month I was planning a new reference page for my site, the kind of page AI tools read closely because it answers a lot of questions in one place. Halfway through the plan, I stopped on one question: if ChatGPT reads every line and repeats it, will anyone hear my name?",
+      "In a study Semrush published in June, the researcher Kevin Indig tracked 3,981 times a website showed up as a source in AI answers. In 62% of them, the AI linked the site in its sources and never said the business's name in the answer. ChatGPT had the widest gap. It linked a source in 87% of its appearances and named the brand in about 21%.",
+      "So AI can use your work in three ways. It can use it quietly, it can link to it in the small print, or it can say your name in the sentence the customer reads. Only that last one sends someone looking for you.",
+    ],
+    sections: [
+      {
+        heading: "The signal: get your name said on other people's websites",
+        paragraphs: [
+          "When a friend asks you for a good mechanic, you don't send them to the shop whose sign you drove past once. You send them to the one three different people have mentioned to you. AI tools seem to lean the same way. Ahrefs studied 75,000 brands and found that how often other websites mentioned a brand by name tracked its AI visibility far more closely than backlinks did. Mentions in YouTube videos tracked closest of all.",
+          "That study shows a pattern, not proof of cause, and it left out very small sites. Other research points the same direction. A University of Toronto team found in 2025 that AI search leans heavily on what others say about a business over what the business says about itself.",
+          "For a local business, those other websites can be modest. Your chamber of commerce member page counts, and so does a supplier's list of shops that carry their product, a story in the local paper or the page for an event you sponsored. Each one is a place where someone other than you writes your name next to what you do.",
+        ],
+        image: {
+          src: '/blog/how-do-you-get-ai-to-mention-your-business/used-linked-named.png',
+          alt: "Three ways AI can use your work. Card 1, Used: your facts end up in the answer, but your name and link don't, so no one hears of you. Card 2, Linked: your page sits in the sources, in the small print under the answer, so a few may click. Card 3, glowing, Named: your business name is in the sentence the customer reads, so they look for you.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 1,
+        },
+      },
+      {
+        heading: "The static: waiting on a file to get you credit",
+        paragraphs: [
+          "Every few months a new file or snippet of code gets passed around as the way to make AI notice you. The popular one right now is llms.txt, a text file that lists your pages for AI tools. Ahrefs checked 137,000 sites in June, and of the sites that had one, 97% never got a single request for it.",
+          "Google's guide for site owners says you don't need to create \"new machine readable files, AI text files, markup, or Markdown to appear in Google Search.\" Keep anything you already have. It just won't bring your name back on its own.",
+        ],
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "Medium is one of the biggest publishing sites on the internet. In that same Semrush study, AI tools used Medium as a source 16 times and never once said its name.",
+          "Size didn't protect it. The articles were useful enough to quote, so the AI quoted them, and the people reading those answers never learned where the words came from. The brands that got named more often were the ones people already knew, and being known starts off your own site.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Ask ChatGPT, Gemini or Perplexity a question your website answers well, worded the way a customer would ask it.",
+          "2. Open the sources and write down what happened: your name in the answer, your link in the sources, both, or neither.",
+          "3. If you got a link with no name, or nothing, write down one place outside your site that could mention you by name.",
+          "A link in the small print is a start. I'd rather your name be in the sentence your customer reads. Next week is your new-year AI check-up.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/how-do-you-get-ai-to-mention-your-business#article",
+      headline: "How Do You Get AI to Mention Your Business? Simplified",
+      description: "AI tools often use or link a business's work without saying its name. What the research says gets your name into the answer, why the llms.txt file won't do it, and a ten-minute check of your own.",
+      datePublished: '2026-12-21',
+      dateModified: '2026-12-21',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/how-do-you-get-ai-to-mention-your-business",
+      },
+      keywords: ['get AI to mention your business', 'AI citations', 'brand mentions', 'llms.txt', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 637,
+      inLanguage: 'en-US',
+    },
+  },
+  {
     slug: "do-your-reviews-say-what-you-did",
     title: "Do Your Reviews Say What You Did? Simplified",
     date: '2026-12-14',
