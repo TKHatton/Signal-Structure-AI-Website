@@ -23,6 +23,96 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "do-your-reviews-say-what-you-did",
+    title: "Do Your Reviews Say What You Did? Simplified",
+    date: '2026-12-14',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "AI review summaries are built from the words customers write. Why reviews that name the job help AI describe your business, how Google's own task question and your service list help, why scripting reviews backfires, and a ten-minute check of your own.",
+    readTime: '4 min read',
+    content: [
+      "In November, Google brought Ask Maps to more than 200 countries and territories. You type a question into Google Maps in plain words, and Maps answers from information on more than 300 million places, including reviews from over 500 million contributors.",
+      "Google's documentation for its AI review summaries is even more direct. It says they're \"based solely on user reviews.\"",
+      "So your reviews are part of how AI describes you. A review that says \"Great service\" tells an AI tool that someone was happy. A review that says \"They fixed our leaking water heater the same afternoon\" tells it what you do and how fast you do it. The more of your reviews say what you did, the more an AI tool has to say about you.",
+    ],
+    sections: [
+      {
+        heading: "The signal: make it easy for customers to name the job",
+        paragraphs: [
+          "When a hiring manager calls a reference, the useful question isn't \"Was she good?\" It's \"What did she do for you?\" The answer to the second one is the part that gets someone hired.",
+          "Google asks a version of that question for you. For service businesses, Google says customers \"may be asked to identify what tasks your business performed,\" and that information \"will be used in the review.\" If a job you do isn't offered as a choice, you can add it to the service list on your Business Profile.",
+          "Timing helps too. Ask on the day you finish, while the work is fresh in everyone's mind. Google suggests putting your review link on receipts and in thank-you emails, so the ask arrives with the job.",
+          "Take Sassafras Hill Grooming in Sanford, a business made up for this issue. It has two five-star reviews. One says \"Great place. Highly recommend.\" The other says \"They worked the mats out of our doodle's coat without shaving him, and had him ready in two hours.\" Both customers were happy, and only the second one tells an AI tool what Sassafras Hill is good at.",
+          "A useful review doesn't have to be long. In BrightLocal's 2026 survey of US consumers, \"long and detailed\" came last among the things people look for in a review. A handful of words about the job does more than a paragraph about how lovely everyone was.",
+        ],
+        image: {
+          src: '/blog/do-your-reviews-say-what-you-did/same-stars-two-reviews.png',
+          alt: "Same stars, two reviews. Two five-star review cards. Left: Great place. Highly recommend. Right, glowing: They worked the mats out of our doodle's coat without shaving him, and had him ready in two hours. Sassafras Hill Grooming is a made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 4,
+        },
+      },
+      {
+        heading: "The static: writing the review for them",
+        paragraphs: [
+          "It's tempting to hand customers a script: mention our name, the town, the service. Google's review rules say businesses shouldn't \"request that specific content be included\" when they ask. The same rules ban offering a discount or anything else in exchange, and asking only the customers you know are happy.",
+          "A script also shows. Ten reviews that all say \"best roofer in Apex\" read like one very enthusiastic person with ten accounts.",
+          "Ask plainly, ask everyone, and let each customer tell it their own way. The details they remember are usually the ones the next customer cares about.",
+        ],
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "When I send someone a free Signal Score, a review is never part of the deal. If I ask for one, I ask later, on its own.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Open your Google Business Profile and check your service list. Add any job you do that's missing.",
+          "2. Read your last ten reviews and count how many name a job, a problem or a result. That's your starting point.",
+          "3. Write a plain ask you can send the day you finish a job: a thank-you and your Google review link, with nothing about what to write. Send it to your last two customers.",
+          "Your customers already know what you did for them. Most of them only need to be asked. Next week is about getting AI to name you and credit your work.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+        image: {
+          src: '/blog/do-your-reviews-say-what-you-did/the-job-list.png',
+          alt: "A customer review card asking What tasks did they do? with water heater repair checked. Notes beside it: Google asks this sometimes, on reviews for service businesses. If a job is missing, add it to your service list.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 1,
+        },
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/do-your-reviews-say-what-you-did#article",
+      headline: "Do Your Reviews Say What You Did? Simplified",
+      description: "AI review summaries are built from the words customers write. Why reviews that name the job help AI describe your business, how Google's own task question and your service list help, why scripting reviews backfires, and a ten-minute check of your own.",
+      datePublished: '2026-12-14',
+      dateModified: '2026-12-14',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/do-your-reviews-say-what-you-did",
+      },
+      keywords: ['Google reviews', 'AI review summaries', 'how to get better reviews', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 606,
+      inLanguage: 'en-US',
+    },
+  },
+  {
     slug: "does-your-business-name-match-everywhere",
     title: "Does Your Business Name Match Everywhere? Simplified",
     date: '2026-12-07',
