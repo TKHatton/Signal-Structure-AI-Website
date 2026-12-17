@@ -23,6 +23,91 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-do-you-update-what-ai-knows-about-your-business",
+    title: "How Do You Update What AI Knows About Your Business? Simplified",
+    date: '2026-12-28',
+    author: 'Lenise Kenney',
+    pillar: 'Signal & Static',
+    description:
+      "A new-year check-up for what AI knows about your business: why your Google Business Profile comes first, why changing a page's date without changing the page backfires, and a ten-minute check of your own.",
+    readTime: '4 min read',
+    content: [
+      "Juniper Row Bakery in Burlington stopped making wedding cakes in March so the owner could have her Saturdays back. In May she raised her bread prices. Juniper Row is made up for this issue, but its website is a familiar one: the wedding cake order page is still up, the price list is from last year, and the hours still say open Saturdays.",
+      "In December, a couple asks ChatGPT for a wedding cake baker near Burlington. Juniper Row can come up in that answer, because the page that says it makes wedding cakes is still there to find. An AI tool describes a business from what it can read, and nothing on Juniper Row's site says what changed in March.",
+      "A year is long enough for any business to drift away from its own pages. A new-year check-up is one sitting where you make the facts AI reads match the business you run now.",
+    ],
+    sections: [
+      {
+        heading: "The signal: update the facts that changed this year, starting with your Google Business Profile",
+        paragraphs: [
+          "Every August, schools send home the same form asking whether your phone number, address or emergency contact has changed. Nobody minds filling it out, and without it the office would still be calling a number from three years ago.",
+          "Your Business Profile is that form, and AI tools read it. Google's guide for site owners says Business Profiles \"can help your products and services to be visible in both AI responses and other Google Search results.\" When BrightLocal, a company that makes local marketing tools, looked at the sources AI tools used to answer local questions, Google Business Profiles came up more than any other single website.",
+          "Start with the parts that change: hours, services and prices. Google has a services editor for this, and it reviews your changes before they go live, so make them this week instead of the night before you need them.",
+          "Then do the same on your website. Google's guide puts it plainly: \"Check your pages for factual errors, and update them when information changes.\"",
+        ],
+        image: {
+          src: '/blog/how-do-you-update-what-ai-knows-about-your-business/bakery-changed-v2.png',
+          alt: "Under the title The bakery changed. The website didn't., two cards side by side. The left card, What changed this year, lists: stopped wedding cakes in March, raised bread prices in May, closed on Saturdays. The right card, glowing green, What AI can still find, lists: the wedding cake order page, last year's price list, and hours that say open Saturdays. A note at the bottom reads: Juniper Row Bakery is a made-up example.",
+          width: 1600,
+          height: 900,
+          afterParagraph: 4,
+        },
+      },
+      {
+        heading: "The static: changing the date without changing the page",
+        paragraphs: [
+          "AI tools lean toward pages that were updated recently. Seer Interactive, a marketing research firm, looked at thousands of pages that ChatGPT, Gemini and Perplexity pointed to in their answers this year, and nearly three out of four had been updated within the past year.",
+          "Once you know that, the shortcut is tempting. You open an old page, change \"Updated 2024\" to \"Updated 2026,\" and save.",
+          "Google put that move on its own list of warning signs. Its guide to helpful content asks site owners, \"Are you changing the date of pages to make them seem fresh when the content has not substantially changed?\" A new date on last year's price list is still last year's price list, and now it looks current.",
+          "Change the date when you change something a customer would want to know.",
+        ],
+      },
+      {
+        heading: "What this looks like",
+        paragraphs: [
+          "In November, I moved my next book's launch from December 13 to March 8. I made that call so the book gets a proper launch, with time to advertise and line up press before launch day.",
+          "The December date was already in the bio at the bottom of this newsletter and in posts I'd written ahead of time. Changing the date was one decision. Getting it right meant going back to every place I'd already written the old one.",
+          "A business has more of those places than a book does: the Business Profile, the website, and the directory listings you set up years ago and haven't opened since.",
+        ],
+      },
+      {
+        heading: "Try this week",
+        paragraphs: [
+          "1. Open your Google Business Profile and read your hours, services and prices the way a new customer would. Fix anything that changed this year.",
+          "2. Open the page on your website that lists what you offer. Make the same fixes, and change the page's date only if you changed something on it.",
+          "3. Write down what you changed and when. Next December's check-up starts from that list.",
+          "You changed a lot this year. It's worth ten minutes to make sure the places that describe you changed with it. Next week is what changed in AI search in 2026.",
+          "Signal & Static. One signal to add, one static to remove, every week.",
+        ],
+      },
+    ],
+    cta: {
+      text: "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      href: '/signal-score-report',
+      buttonLabel: 'Get Your Signal Score',
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': "https://signalstructure.ai/blog/how-do-you-update-what-ai-knows-about-your-business#article",
+      headline: "How Do You Update What AI Knows About Your Business? Simplified",
+      description: "A new-year check-up for what AI knows about your business: why your Google Business Profile comes first, why changing a page's date without changing the page backfires, and a ten-minute check of your own.",
+      datePublished: '2026-12-28',
+      dateModified: '2026-12-28',
+      author: { '@id': 'https://signalstructure.ai/about#lenise-kenney' },
+      publisher: { '@id': 'https://signalstructure.ai/#organization' },
+      isPartOf: { '@id': 'https://signalstructure.ai/blog/#blog' },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': "https://signalstructure.ai/blog/how-do-you-update-what-ai-knows-about-your-business",
+      },
+      keywords: ['update what AI knows about your business', 'Google Business Profile', 'content freshness', 'page dates', 'AI visibility', 'Signal & Static'],
+      articleSection: 'Signal & Static',
+      wordCount: 680,
+      inLanguage: 'en-US',
+    },
+  },
+  {
     slug: "how-do-you-get-ai-to-mention-your-business",
     title: "How Do You Get AI to Mention Your Business? Simplified",
     date: '2026-12-21',
