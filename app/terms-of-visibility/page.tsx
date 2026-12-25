@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Montserrat, Source_Serif_4 } from 'next/font/google';
 import { withSocial } from '@/lib/seo';
+import { isPublished } from '@/lib/blog-posts';
 
 // Terms of Visibility: the channel's own section of signalstructure.ai.
 // Its look (night blues plus streetlight gold, Montserrat, a serif for quotes)
@@ -72,7 +73,15 @@ const PLATFORMS = [
 
 const ARTICLES = [
   {
+    href: '/terms-of-visibility/what-changed-in-the-fine-print-q4-2026',
+    date: '2026-12-27',
+    label: 'Quarterly report · December 27, 2026',
+    title: 'What Changed in the Fine Print: October to December 2026',
+    blurb: 'The fourth-quarter report. Changes to platform terms and policies from the last three months, in plain words.',
+  },
+  {
     href: '/terms-of-visibility/who-benefits-when-you-click-accept',
+    date: '2026-12-04',
     label: 'Article · December 4, 2026',
     title: 'Who Benefits When You Click Accept?',
     blurb: 'What I found when I finally looked up what cookie banners are asking.',
@@ -213,7 +222,7 @@ export default function TermsOfVisibilityPage() {
       <section id="articles" className="max-w-6xl mx-auto px-6 pt-16 pb-2 scroll-mt-24">
         <h2 className={`${heading} m-0 mb-6 text-[32px]`}>Articles</h2>
         <div className="flex flex-col gap-4">
-          {ARTICLES.map((a) => (
+          {ARTICLES.filter((a) => isPublished(a)).map((a) => (
             <Link
               key={a.href}
               href={a.href}

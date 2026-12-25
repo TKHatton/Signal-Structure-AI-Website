@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { getAllPosts, isListedInSearch } from '@/lib/blog-posts'
+import { getAllPosts, isListedInSearch, isPublished } from '@/lib/blog-posts'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://signalstructure.ai'
@@ -105,6 +105,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    // Terms of Visibility pieces join the sitemap on their date (same rule as blog posts).
+    ...(isPublished({ date: '2026-12-27' })
+      ? [{
+          url: `${baseUrl}/terms-of-visibility/what-changed-in-the-fine-print-q4-2026`,
+          lastModified: new Date('2026-12-27'),
+          changeFrequency: 'monthly' as const,
+          priority: 0.8,
+        }]
+      : []),
     {
       url: `${baseUrl}/terms-of-visibility/who-benefits-when-you-click-accept`,
       lastModified: new Date('2026-12-04'),

@@ -1,0 +1,25 @@
+# Publishes the week's Terms of Visibility piece on its date.
+# Terms of Visibility pieces carry their Sunday date, so a piece pushed early
+# stays hidden. This pushes an empty commit every Sunday at 4 AM Eastern
+# (09:00 UTC; 5 AM during daylight time), which makes Netlify rebuild and show it.
+name: Sunday Terms of Visibility publish
+
+on:
+  schedule:
+    - cron: '0 9 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Empty commit to trigger the Netlify build
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Sunday rebuild: publish this week's Terms of Visibility piece"
+          git push
