@@ -23,6 +23,102 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "what-changed-in-ai-search-in-2026",
+    "title": "What Changed in AI Search in 2026? Simplified",
+    "date": "2027-01-04",
+    "author": "Lenise Kenney",
+    "pillar": "Signal & Static",
+    "description": "What changed in AI search in 2026 and the one change a business owner can use: free reports that show where AI answers use your website, plus why one tool's change shouldn't rewrite your plan.",
+    "readTime": "4 min read",
+    "content": [
+      "When 2026 began, Google could tell you how often your website showed up in its search results. It had no separate report for how often your pages showed up in its AI answers. That report reached some websites in June, and by August 31 Google had opened it to all of them.",
+      "It arrived in a crowded year. ChatGPT started testing ads in the United States in February. In May, Google said more than a billion people a month were using AI Mode, the version of Google Search that answers you in a conversation.",
+      "Business owners had no say in either of those. The report is the change you can put to work, because it shows which of your pages Google's AI answers are already using."
+    ],
+    "sections": [
+      {
+        "heading": "The signal: open the reports that show where AI uses your website",
+        "paragraphs": [
+          "A power bill gives you one number for the whole house. You can see that you used more in July, but you can't tell whether it was the air conditioner or the old freezer in the garage. Google's new report is a meter on one room. It pulls AI Overviews and AI Mode out on their own and shows how often links to your site appeared there, and on which pages.",
+          "You'll find it in Google Search Console, a free service for anyone who can show they own their website. Look for the Generative AI report under Performance. If it isn't there, Google says your site may not have appeared in enough AI answers yet, and that tells you something too.",
+          "The report only covers Google Search, so ChatGPT isn't in it. Microsoft opened its own version in February inside Bing Webmaster Tools. That one covers Copilot and Bing's AI summaries, and it includes a sample of the phrases the AI was looking up when it used your page."
+        ],
+        "image": {
+          "src": "/blog/what-changed-in-ai-search-in-2026/meter-on-one-room.png",
+          "alt": "Under the title One number for the house. Now a meter on one room., two cards side by side. The left card, Before, shows one total: all of Google Search, 1,200 times shown. The right card, glowing green, Now, shows the AI answers on their own: 140 times shown, with the top page listed as Our Services. A note at the bottom reads: Example numbers, not an actual website.",
+          "width": 1600,
+          "height": 900,
+          "afterParagraph": 1
+        }
+      },
+      {
+        "heading": "The static: rebuilding your plan every time one AI tool changes",
+        "paragraphs": [
+          "If you heard last year that posting on Reddit was the way into ChatGPT, August was a hard month for that advice. Promptwatch, a company that tracks AI answers, found that Reddit made up about 3.8% of the sources ChatGPT cited through early August. A week later it averaged 0.5%. Promptwatch called the size of the drop provisional and said it couldn't rule out a problem in its own data, but its November report still had Reddit under 1%.",
+          "Anyone who spent the summer posting there did the work they were told to do, and then the tool changed.",
+          "A website that says plainly what you do is useful to ChatGPT, Google and Copilot all at once. So is a Business Profile with the right hours. When one tool changes how it picks sources, that work still counts with the others."
+        ]
+      },
+      {
+        "heading": "What this looks like",
+        "paragraphs": [
+          "Last March, I asked the AI tools about Signal & Structure AI, and none of them knew the business existed. By April my website said clearly what I do, and the AI tools were still getting it wrong. ChatGPT once described a drug discovery company.",
+          "Then I searched for my own site on Bing and found none of my pages there, so any AI tool that looked in Bing came back with nothing and filled in the blanks. I submitted the site to Bing that month and set up a Yelp listing too.",
+          "By September, all five AI tools I checked could tell you what Signal & Structure AI does when you asked for it by name, and none of them made anything up. Reading my own website one more time would never have shown me what was missing. I had to look at what the search engines could see."
+        ]
+      },
+      {
+        "heading": "Try this week",
+        "paragraphs": [
+          "1. Sign in to Google Search Console and open the Generative AI report under Performance. If your website isn't set up there yet, adding it is your whole task this week. Google says data starts to show up in a few days.",
+          "2. Write down two things: how many times your site appeared, and which page appeared most.",
+          "3. Put a reminder on your calendar for Monday, February 1, to write down the same two things again.",
+          "I can't tell you what AI search will do in 2027. I'd still rather start the year with a number than a guess. Next week is what to do when AI gets your business wrong.",
+          "Signal & Static. One signal to add, one static to remove, every week."
+        ]
+      }
+    ],
+    "cta": {
+      "text": "If you want the full picture of what AI says about your business, that's what the Signal Score is for.",
+      "href": "/signal-score-report",
+      "buttonLabel": "Get Your Signal Score"
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "@id": "https://signalstructure.ai/blog/what-changed-in-ai-search-in-2026#article",
+      "headline": "What Changed in AI Search in 2026? Simplified",
+      "description": "What changed in AI search in 2026 and the one change a business owner can use: free reports that show where AI answers use your website, plus why one tool's change shouldn't rewrite your plan.",
+      "datePublished": "2027-01-04",
+      "dateModified": "2027-01-04",
+      "author": {
+        "@id": "https://signalstructure.ai/about#lenise-kenney"
+      },
+      "publisher": {
+        "@id": "https://signalstructure.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://signalstructure.ai/blog/#blog"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://signalstructure.ai/blog/what-changed-in-ai-search-in-2026"
+      },
+      "keywords": [
+        "what changed in AI search in 2026",
+        "Google Search Console",
+        "AI Overviews",
+        "AI Mode",
+        "Bing Webmaster Tools",
+        "AI visibility",
+        "Signal & Static"
+      ],
+      "articleSection": "Signal & Static",
+      "wordCount": 801,
+      "inLanguage": "en-US"
+    }
+  },
+  {
     slug: "how-do-you-update-what-ai-knows-about-your-business",
     title: "How Do You Update What AI Knows About Your Business? Simplified",
     date: '2026-12-28',
